@@ -6,7 +6,7 @@ const About = () => {
   const stats = [
     {
       label: "Experience",
-      value: "1+ Year",
+      value: "6+ months",
     },
     {
       label: "Speciality",
